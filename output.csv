@@ -1,0 +1,5 @@
+file_name,category,confidence,message
+employment_contract.pdf,Legal,1.0,
+invoice_1001.pdf,Invoice,1.0,
+medical_report_john.pdf,Medical,1.0,
+resume_john_doe.pdf,Resume,1.0,

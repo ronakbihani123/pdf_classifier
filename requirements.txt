@@ -1,0 +1,4 @@
+pdfplumber
+pandas
+nltk
+scikit-learn
